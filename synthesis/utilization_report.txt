@@ -1,0 +1,27 @@
+Vivado v2026.1 Utilization Report
+Design: vending_machine
+Device: xc7vx485tffg1157-1
+Design state: Synthesized
+
+Resource utilization:
+- Slice LUTs: 3
+- LUT as Logic: 3
+- Slice Registers: 3
+- Register as Flip Flop: 3
+- Register as Latch: 0
+- F7 Muxes: 0
+- F8 Muxes: 0
+- Block RAM tiles: 0
+- DSPs: 0
+- Bonded IOBs: 5
+- BUFGCTRL: 1
+
+Primitive summary:
+- IBUF: 4
+- FDCE: 3
+- LUT4: 2
+- OBUF: 1
+- LUT5: 1
+- LUT3: 1
+- LUT2: 1
+- BUFG: 1
