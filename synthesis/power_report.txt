@@ -1,0 +1,23 @@
+Vivado v2026.1 Power Report
+Design: vending_machine
+Device: xc7vx485tffg1157-1
+Design state: Synthesized
+
+Total On-Chip Power: 0.892 W
+Dynamic Power: 0.644 W
+Device Static Power: 0.248 W
+Junction Temperature: 26.2 C
+Confidence Level: Low
+
+On-chip components:
+- Slice Logic: 0.049 W (9 used)
+- LUT as Logic: 0.040 W (3 used)
+- BUFG: 0.006 W (1 used)
+- Register: 0.003 W (3 used)
+- Signals: 0.076 W (13)
+- I/O: 0.518 W (5 used)
+- Static Power: 0.248 W
+
+Clock constraints: none listed.
+Simulation activity file: none.
+Design state: synthesized, not fully placed and routed.
